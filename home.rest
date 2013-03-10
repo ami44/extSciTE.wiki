@@ -1,3 +1,5 @@
+.. -*- coding: utf-8 -
+
 `extSciTE <https://github.com/ami44/extSciTE>`_ est une collection d'outils qui s'intègrent à l'éditeur `SciTE <http://www.scintilla.org/SciTE.html>`_. Ce wiki a pour objectif de récapituler comment configurer SciTE pour exploiter extSciTE sur un nouveau poste de travail sous Linux ou Windows. Pour toutes remarques ou bugs, merci de vous rendre sur cette page `issues <https://github.com/ami44/extSciTE/issues>`_.
 
 

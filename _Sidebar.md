@@ -4,14 +4,14 @@
 
 ### extSciTE
 
-  * [[bookmark|extscite.bookmark.rest]]
+  * [[Bookmark|extscite.bookmark]]
 
 ### SciTE
 
-  * [[liens utiles|scite.links.rest]]
-  * [[SciTEUser.properties|scite.sciteuser.properties.rest]]
+  * [[Liens utiles|scite.links]]
+  * [[SciTEUser.properties|scite.sciteuser.properties]]
   
 Astuces  
-  * [[json lexer|scite.json.lexer.rest]]
-  * [[police consolas|scite.consolas.rest]]
+  * [[Json lexer|scite.json.lexer]]
+  * [[Police consolas|scite.consolas]]
 
