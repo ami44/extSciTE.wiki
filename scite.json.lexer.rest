@@ -1,0 +1,10 @@
+.. -*- coding: utf-8 -
+
+json lexer
+=======================================================
+
+Pour associer les fichiers \*.json au même lexer que les fichiers \*.js , éditer le fichier ``cpp.properties`` (menu --> Options --> Edit properties -> Open cpp.properties) et corriger la variable ``file.patterns.js`` : ::
+
+    file.patterns.js=*.js;*.es;*.json
+
+
