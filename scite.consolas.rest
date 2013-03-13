@@ -5,6 +5,12 @@ Police consolas
 
 ``Consolas`` (wikipedia : `fr <http://fr.wikipedia.org/wiki/Consolas>`_, `en <http://en.wikipedia.org/wiki/Consolas>`_) est une police monospace qui rend les sorties dans la console plus agréable.
 
+
+Autres polices
+--------------------------------------------------------------------------------------------------
+
+- http://www.google.com/fonts
+
 Installer la police consolas
 --------------------------------------------------------------------------------------------------
 
