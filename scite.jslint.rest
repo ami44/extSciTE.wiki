@@ -1,0 +1,12 @@
+.. -*- coding: utf-8 -
+
+Vérifier les fichiers \*.js et \*.json avec jslint
+====================================================================
+
+- installer jslint : ``npm install -g jslint``
+- éditer le fichier ``cpp.properties`` (menu --> Options --> Edit properties -> Open cpp.properties) et ajouter en bas du fichier : ::
+
+    command.build.$(file.patterns.js)=jslint $(FileNameExt)
+
+- ouvrir un fichier javascript dans SciTE et F7
+
