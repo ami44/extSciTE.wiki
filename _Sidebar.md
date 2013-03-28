@@ -13,5 +13,6 @@
   
 Astuces  
   * [[Json lexer|scite.json.lexer]]
+  * [[Jslint *.js|*.json lexer|scite.jslint]]
   * [[Police consolas|scite.consolas]]
 
