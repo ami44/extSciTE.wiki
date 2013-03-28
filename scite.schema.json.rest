@@ -3,7 +3,7 @@
 Valider un schéma json
 ====================================================================
 
-Valider schema draft 4
+Valider schéma version 4 avec jayschema
 ---------------------------------------------------------------------
 
 - installer jayschema : ``npm install -g jayschema``
