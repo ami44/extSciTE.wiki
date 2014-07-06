@@ -4,7 +4,12 @@ Vérifier les fichiers \*.js et \*.json avec jslint
 ====================================================================
 
 - installer jslint : ``npm install -g jslint``
-- éditer le fichier ``cpp.properties`` (menu --> Options --> Edit properties -> Open cpp.properties) et ajouter en bas du fichier : ::
+- éditer le fichier ``cpp.properties`` (menu --> Options --> Edit properties -> Open cpp.properties) 
+- dans cpp.properties vérifier file.patterns.js : ::
+
+    file.patterns.js=*.js;*.json;*.es
+
+- dans cpp.properties ajouter en bas du fichier : ::
 
     command.build.$(file.patterns.js)=jslint $(FileNameExt)
 
