@@ -3,7 +3,17 @@
 Valider un schéma json
 ====================================================================
 
-Valider schéma version 4 avec jayschema
+Valider schéma json avec jayschema globalement
+---------------------------------------------------------------------
+
+- installer jayschema : ``npm install -g jayschema``
+- éditer le fichier ``SciTEUser.properties`` (menu --> Options --> Open User Options File) et ajouter  : ::
+
+    command.go.*.schema.json=jayschema "$(FilePath)"
+
+- ouvrir un fichier qui a l'extension ``*.schema.json`` dans SciTE et F7
+
+Valider schéma json localement avec des options
 ---------------------------------------------------------------------
 
 - installer jayschema : ``npm install -g jayschema``
@@ -12,4 +22,4 @@ Valider schéma version 4 avec jayschema
 
     command.go.monFichierSchema.json=jayschema "$(FilePath)"
 
-- revenir au fichier ``monFichierSchema.json`` dans SciTE et F5
+- revenir au fichier ``monFichierSchema.json`` dans SciTE et F7
