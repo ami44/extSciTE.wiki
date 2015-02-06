@@ -16,8 +16,8 @@ console=console.log(JSON.stringify(!, null, 4))
 Abbrev Usage
 --------------------------------------------------------------
 
-write ``c`` and send ``CTRL+B`` (or CTRL+I`` see under)
-or write ``co`` and send ``CTRL+B`` (or CTRL+I`` see under)
+write ``c`` and send ``CTRL+B`` (or ``CTRL+I`` see under)
+or write ``co`` and send ``CTRL+B`` (or ``CTRL+I`` see under)
 ....
 
 
